@@ -13,7 +13,7 @@
         "hyperf/logger": "^3.2",
         "hyperf/stringable": "^3.2",
         "hyperf/support": "^3.2",
-        "nesbot/carbon": "^2.73",
+        "nesbot/carbon": "^3.17",
         "phpdocumentor/reflection-docblock": "^6.0",
         "psr/event-dispatcher": "^1.0",
         "psr/log": "^3.0",

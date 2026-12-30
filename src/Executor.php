@@ -42,7 +42,7 @@ class Executor extends StrategyExecutor
             if ($this->isManualExecute($crontab)) {
                 $this->toRunnable($crontab)(false);
             } else {
-                $diff = Carbon::now()->diffInRealSeconds($crontab->getExecuteTime(), false);
+                $diff = Carbon::now()->diffInUTCSeconds($crontab->getExecuteTime(), false);
                 $this->timer->after(max($diff, 0), $this->toRunnable($crontab));
             }
         } catch (Throwable $exception) {
